@@ -6,3 +6,5 @@ This text is going to be **bold**. _Italic_
 ## Heding 2
 ### HEading 3
 [Test](google.com)
+
+[[Test Page]]

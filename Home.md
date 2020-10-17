@@ -5,4 +5,4 @@ Welcome to Foresight!
 * [Our Team](Team)
 
 ## Cultural Policy
-* Motivation
+* [[Motivation]]

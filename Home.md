@@ -6,3 +6,6 @@ Welcome to Foresight!
 
 ## Cultural Policy
 * [[Motivation]]
+
+## Ethics Policy
+* [[Board]]

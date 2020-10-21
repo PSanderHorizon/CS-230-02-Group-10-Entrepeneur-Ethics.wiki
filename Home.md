@@ -5,6 +5,7 @@ Welcome to Foresight!
 * [Our Team](Team)
 
 ## Cultural Policy
+* [[Core Values]]
 * [[Motivation]]
 
 ## Ethics Policy

@@ -1,0 +1,1 @@
+Cores values are most important part as it helps everyone in the organization to reach the goals that have been set for the company. Some of those important values that keep our company and employees together are integrity, Commitment to customers, trustworthiness, diversity, quality, Boldness and   innovation.

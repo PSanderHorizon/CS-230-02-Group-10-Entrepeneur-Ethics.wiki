@@ -2,3 +2,6 @@
 # Paul Sander
 
 Paul Sander is a computer science student at CSU East Bay currently pursuing a four-year degree. He is a founding member of Foresight, and serves a unique role in the company as both a researcher and a beneficiary of their technology. Due to his retinitis pigmentosa, he brings a unique empathy to the company's mission, able to understand and grapple with many of the challenges their clients face. His detail-oriented approach to problem solving means that no issue, no matter how small, is left untouched as the company works to continually improve its technology.
+
+#Srishti
+Srishti is an undergraduate student of computer science at California State University , East Bay. She is marketing leader at Foresight, and works in the marketing and the social department of the company. The goal is to help our clients as much as possible and create awareness among others who need help. She is an active participant in understanding the mindsets and capturing the imaginations of consumers, investors, business leaders, and key influencers in the business’s market. 

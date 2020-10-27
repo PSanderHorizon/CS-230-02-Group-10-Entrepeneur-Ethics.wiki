@@ -8,4 +8,5 @@ Paul Sander is a computer science student at CSU East Bay currently pursuing a f
 Srishti is an undergraduate student of computer science at California State University , East Bay. She is marketing leader at Foresight, and works in the marketing and the social department of the company. The goal is to help our clients as much as possible and create awareness among others who need help. She is an active participant in understanding the mindsets and capturing the imaginations of consumers, investors, business leaders, and key influencers in the business’s market. 
 
 #Jasleen Kaur
+
 Jasleen Kaur is a Computer Science student in California State University East Bay. She is one of the founders of company ‘Foresight’. She is really interested in experimenting with technology and trying new stuff. She is trying to get latest computer vision software and hardware to help people with low vision. She is working as a Marketing and advertising Manager, who is taking care of financial aspects of marketing and strategizing.

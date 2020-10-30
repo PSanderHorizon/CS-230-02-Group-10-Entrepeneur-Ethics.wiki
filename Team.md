@@ -6,3 +6,7 @@ Paul Sander is a computer science student at CSU East Bay currently pursuing a f
 # Srishti
 
 Srishti is an undergraduate student of computer science at California State University , East Bay. She is marketing leader at Foresight, and works in the marketing and the social department of the company. The goal is to help our clients as much as possible and create awareness among others who need help. She is an active participant in understanding the mindsets and capturing the imaginations of consumers, investors, business leaders, and key influencers in the business’s market. 
+
+# Harjot Kang
+
+Harjot Kang is a computer science student at CSU East Bay. Harjot is interested in learning the ways modern technology works. She is a founding member of a new tech company called “Foresight,” a start-up company that believes in mixed reality and hence is developing Holo glasses for people who need help in seeing things during night time. She believes in the ethics and social responsibilities of a person working in the tech industry. Harjot believes that privacy is an essential aspect of ethical issues in information technology. 

@@ -10,3 +10,9 @@ Srishti is an undergraduate student of computer science at California State Univ
 # Harjot Kang
 
 Harjot Kang is a computer science student at CSU East Bay. Harjot is interested in learning the ways modern technology works. She is a founding member of a new tech company called “Foresight,” a start-up company that believes in mixed reality and hence is developing Holo glasses for people who need help in seeing things during night time. She believes in the ethics and social responsibilities of a person working in the tech industry. Harjot believes that privacy is an essential aspect of ethical issues in information technology. 
+
+#Jasleen Kaur
+
+Jasleen Kaur is a Computer Science student in California State University East Bay. She is one of the founders of company ‘Foresight’. She is really interested in experimenting with technology and trying new stuff. She is trying to get latest computer vision software and hardware to help people with low vision. She is also working as a Marketing and advertising Manager, who is taking care of financial aspects of marketing and strategizing. 
+
+

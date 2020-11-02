@@ -4,6 +4,8 @@ Welcome to Foresight!
 
 * [Our Team](Team)
 
+* [Long-Term Strategy](Strategy)
+
 ## Cultural Policy
 * [[Core Values]]
 * [[Motivation]]

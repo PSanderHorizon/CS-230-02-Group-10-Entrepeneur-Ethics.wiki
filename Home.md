@@ -12,4 +12,5 @@ Welcome to Foresight!
 * [[Motivation]]
 
 ## Ethics Policy
+* [[Core Items]]
 * [[Board]]

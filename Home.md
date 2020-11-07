@@ -9,7 +9,7 @@ Welcome to Foresight!
 ## Cultural Policy
 * [[Core Values]]
 * [[Motivation]]
-* Summary
+* [[Summary]]
 
 ## Ethics Policy
 * [[Core Items]]

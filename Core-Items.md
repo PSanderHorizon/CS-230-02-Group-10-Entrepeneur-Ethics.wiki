@@ -3,5 +3,5 @@
 3.	Clean Environment- Our employees work in a clean and friendly environment so that customers can feel comfortable and can get best service from our company. Our staff behaves responsibly which helps us maintain balance between customers and employees. We also take reviews from our customers in accordance to service by our staff so that we can improve every time and work on our weak points.
 4.	Tobacco Products- The use of tobacco products on property or outside of permitted areas is strictly prohibited. We have a boundary area outside our building so that people can understand our needs and can smoke outside of that boundary area. 
 5.	Be socially beneficial- We try to respect all social and legal norms in United States and make high-quality products for people with low vision. Advance technology has helped a lot in helping people with any eye disabilities. 
-6.       Eco-Friendly and Responsible - All of our products are made from material that is eco friendly or in other have no harm on environment.
+6.      Eco-Friendly and Responsible - All of our products are made from material that is eco friendly or in other have no harm on environment.
 Moreover, we try to use products made from recycled material to decrease the amount o pollution in our country. For example, using paper bags only or other recycled products.

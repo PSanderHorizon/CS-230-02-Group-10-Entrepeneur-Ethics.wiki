@@ -1,7 +1,7 @@
-*Co-marketing with sites like franchising.com (https://www.franchising.com/vision_center_franchises/) that do searches for customers available options according to their needs. 
+* Co-marketing with sites like franchising.com (https://www.franchising.com/vision_center_franchises/) that do searches for customers available options according to their needs. 
 
-*Many funding opportunities available from companies like Johnson&Johnson vision (https://www.jnjvisionpro.com/grants).
+* Many funding opportunities available from companies like Johnson&Johnson vision (https://www.jnjvisionpro.com/grants).
 
 * Exsight ventures (http://www.exsightventures.com/thesis.html) ,ExSight invests in early-stage companies that are developing breakthrough technologies to aid, diagnose, and treat large populations of those afflicted with vision diseases. Massive market and global trends demands for better eyecare now. ExSight is an ideal partner for the most promising companies and will surely be interested in our startup. 
 
-*Special conferences with companies like VisionAware (https://visionaware.org/) that work in the same field.  
+* Special conferences with companies like VisionAware (https://visionaware.org/) that work in the same field.  

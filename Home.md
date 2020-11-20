@@ -18,4 +18,4 @@ Welcome to Foresight!
 ## Experimentation and Priorities
 
 * [[Experimentation]]
-* Priorities
+* [[Priorities]]

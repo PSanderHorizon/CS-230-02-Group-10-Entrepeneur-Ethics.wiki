@@ -2,7 +2,7 @@
 Welcome to Foresight!
 
 * [[Long-Term Vision Statement]]
-* External Opportunities
+* [[External Opportunities]]
 * [Our Team](Team)
 * [Long-Term Strategy](Strategy)
 

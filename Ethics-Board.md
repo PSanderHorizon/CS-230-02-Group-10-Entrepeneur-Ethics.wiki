@@ -8,3 +8,5 @@ Also a former engineer at Microsoft working on the Kinect, Johnny Lee was also r
 	
 ### Sebastian Thrun
 A former Google engineer, he founded Google X, a skunkworks research and development department at Google that oversaw the development of several products, including Waymo and Google Glass. We are excited to bring his knowledge of small-scale wearable device hardware and interfaces to our team at Foresight.
+
+[Back to Foresight Home](Home)

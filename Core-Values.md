@@ -1,1 +1,3 @@
-Cores values are most important part as it helps everyone in the organization to reach the goals that have been set for the company. Every single business decision should be aligned with these values. Some of those important values that keep our company and employees together are integrity, Commitment to customers, trustworthiness, diversity, quality, Boldness and   innovation. 
+Cores values are most important part as it helps everyone in the organization to reach the goals that have been set for the company. Every single business decision should be aligned with these values. Some of those important values that keep our company and employees together are integrity, commitment to customers, trustworthiness, diversity, quality, boldness and innovation. 
+
+[Back to Foresight Home](Home)

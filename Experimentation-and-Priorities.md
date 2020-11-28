@@ -2,4 +2,4 @@ As stated earlier in strategy, our company will be working hard to establish our
 
 Our primary priority will be completing the prototype. We will then focus on establishing partnerships with medical or advocacy groups to expand our reach, followed by building a manufacturing and distribution network.
 
-[Home](Back to Foresight home)
+[Back to Foresight Home](Home)

@@ -27,4 +27,4 @@ We have reviewed a several assistive vision devices already on the market, inclu
 * Sell 10k units
 * Sell 2k add-on accessories
 
-[[Home]]
+[Return to Foresight Home](Home)

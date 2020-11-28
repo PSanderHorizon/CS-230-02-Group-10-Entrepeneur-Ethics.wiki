@@ -3,7 +3,7 @@ Welcome to Foresight!
 
 * [[Long-Term Vision Statement]]
 * [[External Opportunities]]
-* [Our Team](Team)
+* [Meet Our Team](Team)
 * [Long-Term Strategy](Strategy)
 
 ## Cultural Policy

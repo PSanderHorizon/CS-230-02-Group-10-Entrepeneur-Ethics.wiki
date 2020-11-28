@@ -13,6 +13,6 @@ Welcome to Foresight!
 
 ## Ethics Policy
 * [[Core Items]]
-* [[Board]]
+* [[Ethics Board]]
 
 ## [[Experimentation and Priorities]]

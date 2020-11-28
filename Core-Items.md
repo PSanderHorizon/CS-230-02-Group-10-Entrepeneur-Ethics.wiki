@@ -5,3 +5,5 @@
 5. Be socially beneficial- We try to respect all social and legal norms in United States and make high-quality products for people with low vision. Advance technology has helped a lot in helping people with any eye disabilities. 
 6. Eco-Friendly and Responsible - All of our products are made from material that is eco friendly or in other have no harm on environment.
 Moreover, we try to use products made from recycled material to decrease the amount o pollution in our country. For example, using paper bags only or other recycled products.
+
+[Back to Foresight Home](Home)

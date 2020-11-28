@@ -12,4 +12,4 @@ Our purpose is to advance the cutting edge of computer vision technology in orde
 * How can we better enable those with low vision impairments to function independently more reliably?
 * How can we further the state of the art in computer-assisted vision technology in service of this goal?
 
-[[Home]]
+[Back to Foresight Home](Home)

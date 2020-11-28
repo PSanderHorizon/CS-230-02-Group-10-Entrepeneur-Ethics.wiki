@@ -22,4 +22,4 @@ Harjot Kang is a computer science student at CSU East Bay. Harjot is interested 
 <img align="left" src="https://user-images.githubusercontent.com/70664675/100490120-c9fa8700-30cd-11eb-93db-7e1eae84ede5.png">
 Jasleen Kaur is a Computer Science student in California State University East Bay. She is one of the founders of company ‘Foresight’. She is really interested in experimenting with technology and trying new stuff. She is trying to get latest computer vision software and hardware to help people with low vision. She is also working as a Marketing and advertising Manager, who is taking care of financial aspects of marketing and strategizing. 
 
-
+[Return to Foresight Home](Home)

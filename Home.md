@@ -15,4 +15,5 @@ Welcome to Foresight!
 * [[Core Items]]
 * [[Ethics Board]]
 
-## [[Experimentation and Priorities]]
+## Experimentation
+* [[Experimentation and Priorities]]

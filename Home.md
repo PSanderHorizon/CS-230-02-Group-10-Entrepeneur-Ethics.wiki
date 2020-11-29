@@ -1,5 +1,7 @@
+# Foresight
 ### _Solving Vision Access Issues_
-Welcome to Foresight!
+
+Welcome to Foresight! We are a brand-new startup looking to create devices to help those with low or impaired vision.
 
 * [[Long-Term Vision Statement]]
 * [[External Opportunities]]
